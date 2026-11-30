@@ -13,22 +13,22 @@ const ROUTE_META = {
       "Learn about Mobilix, our mission to simplify local transit, private bookings, and vehicle rentals in Kwale County.",
   },
   "/services": {
-    title: "Mobilix Kenya- Services",
+    title: "Mobilix Kenya - Services",
     description:
       "Explore Mobilix local transit, private bookings, car hire, and carrier services across Kwale County.",
   },
   "/tickets": {
-    title: "Mobilix Kenya- Tickets",
+    title: "Mobilix Kenya - Tickets",
     description:
       "View, manage, and verify your Mobilix transit and booking tickets online.",
   },
   "/booking": {
-    title: "Mobilix Kenya- Booking",
+    title: "Mobilix Kenya - Booking",
     description:
       "Reserve rides, private vehicles, and carrier services quickly with Mobilix online booking.",
   },
   "/contact": {
-    title: "Mobilix Kenya- Contact",
+    title: "Mobilix Kenya - Contact",
     description:
       "Get in touch with Mobilix Kenya for ride inquiries, fleet rentals, and customer support.",
   },
