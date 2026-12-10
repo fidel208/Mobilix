@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 
 const ROUTE_META = {
   "/": {
-    title: "Mobilix Kenya- Home",
+    title: "Mobilix Kenya - Mkadinali rides",
     description:
       "Book local transit, private rides, car rentals, and carrier services across Kwale County with Mobilix Kenya.",
   },
@@ -13,12 +13,12 @@ const ROUTE_META = {
       "Learn about Mobilix, our mission to simplify local transit, private bookings, and vehicle rentals in Kwale County.",
   },
   "/services": {
-    title: "Mobilix Kenya - Services",
+    title: "Mobilix Kenya - Our services",
     description:
       "Explore Mobilix local transit, private bookings, car hire, and carrier services across Kwale County.",
   },
   "/tickets": {
-    title: "Mobilix Kenya - Tickets",
+    title: "Mobilix Kenya - Mkadinali tickets",
     description:
       "View, manage, and verify your Mobilix transit and booking tickets online.",
   },
@@ -28,7 +28,7 @@ const ROUTE_META = {
       "Reserve rides, private vehicles, and carrier services quickly with Mobilix online booking.",
   },
   "/contact": {
-    title: "Mobilix Kenya - Contact",
+    title: "Mobilix Kenya - Contact us",
     description:
       "Get in touch with Mobilix Kenya for ride inquiries, fleet rentals, and customer support.",
   },
