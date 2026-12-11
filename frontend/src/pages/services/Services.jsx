@@ -24,7 +24,7 @@ function Services() {
               <p>
                 We provide short distance travels that gives you quick
                 comfortable and dependable rides for your everyday errands.
-                Enjoy timely pickups, expert local driers who give youa smooth
+                Enjoy timely pickups, expert local drivers who give youa smooth
                 journey experience that gets you to your destination on time.
               </p>
               <span id="routes">
@@ -37,7 +37,7 @@ function Services() {
                   <li>Likoni - Kombani</li>
                 </ul>
               </span>
-              <Link>
+              <Link to={"/booking"}>
                 Book now
                 <span className="material-symbols-outlined">
                   arrow_right_alt
@@ -51,7 +51,7 @@ function Services() {
             <span id="description">
               <h2>Private transport and personal bookings</h2>
               <p>
-                We let you experience the utimate comfort with our private
+                We let you experience the ultimate comfort with our private
                 transport service. Travel on our own schedule with complete
                 peace knowing every detail is customized to your preference.
               </p>
@@ -63,7 +63,7 @@ function Services() {
                   <li>Anywhere - Mombasa SGR station</li>
                 </ul>
               </span>
-              <Link>
+              <Link to={"/booking"}>
                 Book now
                 <span className="material-symbols-outlined">
                   arrow_right_alt
@@ -75,10 +75,10 @@ function Services() {
             <span id="description">
               <h2>Carrier services</h2>
               <p>
-                Our dedicated luggage transport service ensures your
-                belongingsreach at your destination safely, securely and right
-                on time. We handle your cargo with care so that you can travel
-                light and worry-free.
+                Our dedicated luggage transport service ensures your belongings
+                reach at your destination safely, securely and right on time. We
+                handle your cargo with care so that you can travel light and
+                worry-free.
               </p>
               <span id="routes">
                 <h3>Routes</h3>
@@ -86,7 +86,7 @@ function Services() {
                   <li>Anywhere across Kwale County</li>
                 </ul>
               </span>
-              <Link>
+              <Link to={"/booking"}>
                 Book now
                 <span className="material-symbols-outlined">
                   arrow_right_alt
@@ -111,7 +111,7 @@ function Services() {
                   <li>Anywhere across Kwale County</li>
                 </ul>
               </span>
-              <Link>
+              <Link to={"/booking"}>
                 Book now
                 <span className="material-symbols-outlined">
                   arrow_right_alt
