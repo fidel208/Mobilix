@@ -13,10 +13,10 @@ function About() {
           <h1>ABOUT US</h1>
           <h2>Built in Kwale - Kenya</h2>
           <p>
-            Mobilix is an established transport service provider company
-            dedicated to give you reliable transport services at your comfort.
-            We offer car hire services, local transit, private transport
-            services and luggage carrier services.
+            Mobilix, also known as Mkadinali rides, is an established transport
+            service provider company dedicated to give you reliable transport
+            services at your comfort. We offer car hire services, local transit,
+            private transport services and luggage carrier services.
           </p>
         </div>
         <div className="about-bottom">
@@ -31,9 +31,9 @@ function About() {
               </p>
               <p>
                 From 2024, we have been offering short distance travels along
-                the kwale routes. Later in 2025, we upgraded to provding private
-                transport services hence letting people experience the ultimate
-                comfort on their own schedules.
+                the kwale routes using mkadinali tuktuks. Later in 2025, we
+                upgraded to provding private transport services hence letting
+                people experience the ultimate comfort on their own schedules.
               </p>
               <p>
                 On 2025, we advanced to providing car rental services where we
